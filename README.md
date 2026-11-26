@@ -129,6 +129,8 @@ These demo logins are for the judging window only; the site will get a private p
 Needs Python 3.12 with [uv](https://docs.astral.sh/uv/), Node 20+, Postgres 14+. Flutter is only for the mobile app.
 
 ```bash
+git clone https://github.com/vbs-0/pam && cd pam
+
 # once: create the Postgres role and two databases (psql as a superuser)
 #   CREATE ROLE pam LOGIN PASSWORD 'pam'; CREATE DATABASE pam OWNER pam; CREATE DATABASE pam_test OWNER pam;
 cd backend
